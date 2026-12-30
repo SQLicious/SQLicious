@@ -1,166 +1,64 @@
-<h1 align="center"> Roopmathi(Ruby) Gunna</h1>
+<p align="center"><img src="assets/banner.svg" alt="Ruby Gunna. Most AI systems fail because the data layer is broken. I build both." width="100%"/></p>
 
 <p align="center">
-  <strong>Senior Data Engineer → AI Platform Engineer</strong><br/>
-  Databricks Lakehouse · Azure · LLM Pipelines · Agentic RAG · Banking · Cybersecurity
+  <a href="https://linkedin.com/in/roopmathi"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="mailto:roopmathi.gj@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email"/></a>
 </p>
 
-<p align="center">
-  <a href="https://linkedin.com/in/roopmathi" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-  </a>
-  <a href="mailto:roopmathi.gj@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email"/>
-  </a>
-</p>
+<h3 align="center">Lead Data Engineer → Forward Deployed Engineer</h3>
+<p align="center">Databricks Lakehouse · Azure · LLM Pipelines · Agentic RAG · Banking · Cybersecurity</p>
 
----
+I'm a Lead Data Engineer with 10+ years of experience building production-grade data platforms across banking, cybersecurity, risk technology, and healthcare.
 
-## About
+My work has focused on lakehouse architectures, governed data pipelines, metadata-driven frameworks, and platform reliability. I lead projects from design and specs through execution.
 
-I’m a Senior Data Engineer with 10+ years of experience building production-grade data platforms across banking, cybersecurity, risk technology, and healthcare.
+I also build AI agents on top of that data, try to break them, and publish what fails.
 
-My work has focused on scalable lakehouse architectures, governed data pipelines, metadata-driven frameworks, and platform reliability. I’m now applying that same foundation to AI platform engineering by building LLM pipelines, retrieval systems, and agent-based workflows on top of strong data infrastructure.
+**5x Claude Certified · Databricks Context Engineer Associate · 8 Microsoft certifications**
 
-**Most AI systems fail because the data layer is broken. I build both.**
+## Start here
 
----
+### [The $0 Difference](https://github.com/SQLicious/zero-dollar-difference)
+Can an AI agent catch a data migration that balances to the dollar and is still wrong? I ran 30 live investigations on Databricks. In one, the agent saw 5 failed tests and still recommended approval. The SQL checks around it said no.
 
-## Featured Projects
+`Databricks` `ai_query` `Spark SQL` `Python`
 
-<table>
-  <tr>
-    <td width="33%" valign="top">
-      <h3>CyberLens</h3>
-      <p><strong>Security data lakehouse + AI analysis</strong></p>
-      <p>Ingests multi-source security telemetry into a medallion architecture and enables natural-language investigation of enterprise security posture.</p>
-      <p><strong>Stack:</strong><br/>Databricks · Delta Lake · LangGraph · Claude API · Chroma · FastAPI · MLflow · Docker</p>
-    </td>
-    <td width="33%" valign="top">
-      <h3>QueryForge</h3>
-      <p><strong>Text-to-SQL platform</strong></p>
-      <p>Includes prompt versioning, SQL validation, automated evaluation, and feedback loops for continuous improvement.</p>
-      <p><strong>Stack:</strong><br/>Claude API · MLflow · RAGAS · FastAPI · PostgreSQL · GitHub Actions · Streamlit · Databricks</p>
-    </td>
-    <td width="33%" valign="top">
-      <h3>PipelineGuardian</h3>
-      <p><strong>Pipeline monitoring + anomaly detection</strong></p>
-      <p>Detects schema drift, volume drops, and SLA breaches, then generates AI-assisted root cause analysis.</p>
-      <p><strong>Stack:</strong><br/>LangGraph · Claude API · Delta Lake · Docker · FastAPI · MLflow · Streamlit · Databricks</p>
-    </td>
-  </tr>
-</table>
+## Already built
 
----
+| Project | What it does | Built with |
+|---|---|---|
+| **[M&A Oracle](https://github.com/omkarnica/capstone_rag_project)** | Finds where executives' public claims contradict their filings. Team capstone; I'm the top contributor by commits | LangGraph · Neo4j · Pinecone · FastAPI |
+| **[QuizSense](https://github.com/SQLicious/Quizsense-ai)** | Turns class transcripts into scenario quizzes, then sends you to the exact video timestamp you missed | LangGraph · FastAPI · Cloud Run |
+| **[Three-database agent](https://github.com/SQLicious/agentbuilder-hw2-rubygunna-multi-db-agent)** | One question answered across Postgres, MongoDB and a policy handbook. [Watch the demo](https://www.youtube.com/watch?v=-bxtMOn3GHU) | LangChain · pgvector · React |
+| **[LaunchLens](https://github.com/SQLicious/LaunchLens_Product_Validator)** | Go or no-go on a product idea, from live Google demand and Amazon supply. [Watch the demo](https://www.youtube.com/watch?v=zAA_MEcIPOk) | LangGraph · SerpApi · Oxylabs |
+| **[Claude Certification Assistant](https://github.com/SQLicious/Claude-Certification-Knowledge-Assitant-Agentic-AI-RAG)** | Agentic RAG that repairs its own retrieval and checks its answers | LangGraph · Chroma · RAGAS |
 
-## Additional Work
+## On the bench
 
-### [M&A Oracle](https://github.com/fnusatvik07/rag-architect-capstone)
-Enterprise RAG capstone for private equity due diligence. Built to surface contradictions across earnings calls, SEC filings, and other research sources using multi-source retrieval and agentic reasoning.
+| Project | Idea | Stage |
+|---|---|---|
+| **[Fine Print](https://github.com/SQLicious/fine-print)** | Ask a credit card agreement a question and see the exact words that answer it | Code written, Databricks run next |
+| **[QueryForge](https://github.com/SQLicious/QueryForge)** | Text-to-SQL for financial data with prompt versioning and evaluation | Early build |
+| **[CyberLens](https://github.com/SQLicious/CyberLens)** | Security data lakehouse you can question in plain English | Design |
+| **[PipelineGuardian](https://github.com/SQLicious/PipelineGuardian)** | Catches schema drift, volume drops and SLA breaches, then explains the cause | Design |
+| **[Raga Clock](https://github.com/SQLicious/raga-clock)** | Sing, and see which notes belong to the raga | Design |
 
-**Stack:** Knowledge Graph · SEC EDGAR · USPTO API · LangGraph · Agentic AI · Multimodal RAG
+## Stack
 
-### [Agentic RAG Claude Code Knowledge Assistant](https://github.com/SQLicious/Agentic_RAG_Assignment_3.git)
-Domain-specific RAG system with adaptive retrieval and multi-step reasoning. Includes query rewriting, corrective retrieval patterns, hallucination grading, semantic caching, and evaluation with RAGAS.
+**Data** Databricks · Delta Lake · Unity Catalog · PySpark · Snowflake · Azure Data Factory · ADLS Gen2<br/>
+**AI** LangGraph · LangChain · Claude API · Claude Code · Codex · MLflow · RAGAS · Pinecone · Qdrant · Chroma<br/>
+**Cloud and languages** Azure · Docker · GitHub Actions · Azure DevOps · Python · SQL · T-SQL
 
-**Stack:** LangGraph · LangChain · Chroma · OpenAI API · RAGAS · Pydantic
+<details>
+<summary><b>All certifications</b></summary>
+<br/>
 
----
+**Anthropic:** Claude Certified Architect Professional · Architect Foundations · Developer Professional · Developer Foundations · Associate Foundations
 
-## Technical Focus
+**Databricks:** Context Engineer Associate · Lakehouse Fundamentals · Generative AI Fundamentals · Building Single-Agent Apps · GenAI App Deployment and Monitoring · Building Retrieval Agents · Data Engineer Professional *(exam January 2027)*
 
-- Data platform architecture for analytics and AI workloads
-- Pipeline reliability, observability, and governance
-- Retrieval systems and agent-based application design
-- LLMOps, evaluation, and production readiness
+**Microsoft:** AI Transformation Leader · Azure Data Engineer Associate (DP-203) · Azure Data Scientist Associate (DP-100) · Fabric Analytics Engineer (DP-600) · Power BI Data Analyst (PL-300) · Azure AI Fundamentals (AI-900) · Azure Data Fundamentals (DP-900) · Azure Fundamentals (AZ-900)
 
----
+</details>
 
-## Tech Stack
-
-**Data Platforms**  
-Databricks · Delta Lake · PySpark · Snowflake · Azure Data Factory · ADLS Gen2
-
-**Cloud & DevOps**  
-Azure · Docker · GitHub Actions · Azure DevOps · Azure Functions
-
-**Languages**  
-Python · SQL · T-SQL · Spark SQL
-
-**Vector Databases**  
-Pinecone · Qdrant · Chroma
-
-**Agent Frameworks**  
-LangGraph · LangChain
-
-**AI Developer Tools**  
-Claude Code · Codex · GitHub Copilot
-
-**LLMOps / Evaluation**  
-MLflow · RAGAS
-
-**Databases**  
-PostgreSQL · Oracle · SQL Server · Cosmos DB
-
----
-
-## Certifications
-
-<table>
-  <tr>
-    <td align="center"><b>Microsoft</b></td>
-    <td align="center"><b>Databricks</b></td>
-    <td align="center"><b>Anthropic</b></td>
-  </tr>
-  <tr>
-    <td valign="top">
-      Azure Data Engineer Associate (DP-203)<br/>
-      Azure Data Scientist Associate (DP-100)<br/>
-      Fabric Analytics Engineer (DP-600)<br/>
-      Power BI Data Analyst (PL-300)<br/>
-      Azure AI Fundamentals (AI-900)<br/>
-      Azure Data Fundamentals (DP-900)<br/>
-      Azure Fundamentals (AZ-900)
-    </td>
-    <td valign="top">
-      Lakehouse Fundamentals<br/>
-      Building Single-Agent Apps on Databricks<br/>
-      GenAI App Deployment and Monitoring<br/>
-      Building Retrieval Agents on Databricks<br/>
-      Data Engineer Professional <i>(in progress)</i>
-    </td>
-    <td valign="top">
-      Claude Code 101<br/>
-      Claude Code in Action<br/>
-      Introduction to MCP<br/>
-      Introduction to Agent Skills<br/>
-     Claude Code Architect Foundations <i>(in progress)</i><br/>
-     Building with the Claude API <i>(in progress)</i><br/>
-    </td>
-  </tr>
-</table>
-
----
-
-## Currently Deepening Knowledge on
-
-- Databricks Mosaic AI
-- Azure AI Foundry
-- LLMOps and evaluation frameworks
-- Agentic system design
-- Enterprise RAG architecture
-
----
-
-## Contact
-
-- **LinkedIn:** [linkedin.com/in/roopmathi](https://linkedin.com/in/roopmathi)
-- **Email:** roopmathi.gj@gmail.com
-- **Location:** New Jersey
-- **Work Authorization:** Canadian citizen eligible for TN visa sponsorship pathway
-
----
-
-<p align="center">
-  <em>Most AI systems fail because the data layer is broken. I build both.</em>
-</p>
+<p align="center">New Jersey · Canadian citizen eligible for TN visa sponsorship pathway</p>
